@@ -1,6 +1,6 @@
 #pragma once
 #include <cstddef>
-#include <assert.h>
+#include <initializer_list>
 
 template <typename T, std::size_t Size>
 class Array
@@ -11,9 +11,8 @@ class Array
 		const	T&	operator []	(std::size_t pI)	const	{ return vArray[pI]; }
 
 				T&	Get			(std::size_t pI);
-	private:
 
-		T vArray [Size];
+				T	vArray		[Size];
 };
 
 #include "array.hxx"
