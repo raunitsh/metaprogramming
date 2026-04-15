@@ -7,19 +7,13 @@ class Array
 {
 	public:
 
-				T& operator []	(std::size_t pI)			
-				{ 
-					static_assert (pI < Size && "out of bounds");
-					return vArray[pI];
-				}
+				T&	operator []	(std::size_t pI)			{ return vArray[pI]; }
+		const	T&	operator []	(std::size_t pI)	const	{ return vArray[pI]; }
 
-		const	T& operator []	(std::size_t pI)	const	
-				{
-					static_assert (pI < Size && "out of bounds");
-					return vArray[pI];
-				}
-
+				T&	Get			(std::size_t pI);
 	private:
 
 		T vArray [Size];
 };
+
+#include "array.hxx"
