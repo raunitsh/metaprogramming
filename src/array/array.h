@@ -1,6 +1,5 @@
 #pragma once
 #include <cstddef>
-#include <initializer_list>
 
 template <typename T, std::size_t Size>
 class Array
