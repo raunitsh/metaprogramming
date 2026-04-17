@@ -12,7 +12,7 @@ endif()
 project ("metaprogramming")
 
 # Add source to this project's executable.
-add_executable (metaprogramming "main.cpp" "main.h" "src/pair/pair.h" "src/tuple/tuple.h" "src/array/array.h")
+add_executable (metaprogramming "main.cpp" "main.h" "src/pair/pair.h" "src/tuple/tuple.h" "src/array/array.h" "src/utils/utils.h")
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET metaprogramming PROPERTY CXX_STANDARD 20)

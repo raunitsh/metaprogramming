@@ -1,6 +1,8 @@
 #pragma once
 #include <cstddef>
 
+#include "../utils/utils.h"
+
 template <typename ...T>
 class Tuple;
 
@@ -41,3 +43,12 @@ auto& Get(Tuple<T...>& pTuple)
 	using TargetType = typename TupleElement<i, Tuple<T...>>::TupleType;
 	return static_cast<TargetType&>(pTuple).uValue;
 }
+
+template <typename Ts>
+struct TupleSize;
+
+template <typename ...Ts>
+struct TupleSize<Tuple<Ts...>>
+{
+	static constexpr size_t size = Count<Ts...>::val;
+};
